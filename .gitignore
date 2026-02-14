@@ -1,0 +1,113 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+ENV/
+env/
+pip-wheel-metadata/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nb.html
+
+# =========================
+# Secrets
+# =========================
+.env
+.env.*
+!.env.example
+**/secrets/
+**/*secret*
+**/*credentials*
+**/*apikey*
+**/*token*
+**/*.pem
+**/*.key
+**/*.p12
+
+# =========================
+# Data (never commit)
+# =========================
+data/
+data/**
+
+# (If you later want to track tiny sample data, create a separate folder like data_sample/
+# and add an exception here.)
+
+# =========================
+# Artifacts / Outputs (never commit)
+# =========================
+artifacts/
+artifacts/**
+
+outputs/
+outputs/**
+
+runs/
+runs/**
+
+logs/
+logs/**
+*.log
+
+# Common ML artifact extensions
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.hdf5
+
+# Predictions / datasets formats
+*.csv
+*.parquet
+*.feather
+
+# Images / charts generated
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.svg
+*.pdf
+*.html
+
+# =========================
+# Caches / Experiment tools
+# =========================
+.cache/
+**/.cache/
+wandb/
+mlruns/
+lightning_logs/
+ray_results/
+optuna/
+tensorboard/
+tb_logs/
+
+# =========================
+# Misc
+# =========================
+*.tmp
+*.bak
